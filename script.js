@@ -12,7 +12,7 @@ const timeDiv = document.querySelector("#time");
 const blockHeight = 50;
 const blockWidth = 50;
 
-let speed = 100;
+let speed = 300;
 
 let timeIntervalId = null;
 
@@ -195,4 +195,5 @@ addEventListener("keydown", (e) => {
         direction = "down";
     }
 });
+
 
